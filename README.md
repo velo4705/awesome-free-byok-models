@@ -1152,7 +1152,7 @@ Zylo API is a unified inference hub providing access to models from DeepSeek, NV
 
 Providers with no replenishing cycle -- use their free models as much as you want; the cost never rises above **$0**.
 
-Filtered for coding and general chat capability across 13 Non-Replenishable providers.
+Filtered for coding and general chat capability across 14 Non-Replenishable providers.
 
 <strong>Jump to a provider or hub:</strong>
 
@@ -1162,6 +1162,7 @@ Filtered for coding and general chat capability across 13 Non-Replenishable prov
   <li><a href="#apishare">APIShare</a></li>
   <li><a href="#auriko">Auriko</a></li>
   <li><a href="#bazaarlink">BazaarLink</a></li>
+  <li><a href="#dgrid">DGrid</a></li>
   <li><a href="#fastrouter">FastRouter</a></li>
   <li><a href="#llmtr">LLMTR</a></li>
   <li><a href="#munito-ai">Munito AI</a></li>
@@ -1278,6 +1279,29 @@ BazaarLink is a lightweight inference gateway offering free models via an OpenAI
 | `recursive/flint-v1.0:free`                | 128K    | `General`   | ~1.5s   |
 | `reflection/beam-free:free`                | Varies  | `Reasoning` | ~2.5s   |
 | `stealth/glyph-cluster:free`               | Varies  | `General`   | ~2.0s   |
+
+### [DGrid](https://dgrid.ai)
+
+DGrid is a lightweight inference gateway offering free models through an OpenAI-compatible endpoint. The free tier provides 100 requests per day with free models only. DGrid currently has 3 models verified.
+
+| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
+| :--------- | :--------- | :----- | :------------- | :-------------- |
+| **Status** | ✅          | ❌      | ✅              | ⚠️              |
+
+🎁 **Free Tier Quota:** Free Models only / 100 RPD
+
+🔗 **Base URL:** `https://api.dgrid.ai/v1`
+
+✅ **Verified:** November 29, 2026
+
+> [!IMPORTANT]
+> This provider requires having to register with a **digital wallet**. You simply need to install a wallet (either as Web extension or from mobile) and create one in order to register, without having to add credits into it.
+
+| Free Model                                | Context | Best For    | Latency |
+| :---------------------------------------- | ------- | ----------- | ------- |
+| `meta-llama/llama-3.3-70b-instruct:free`  | 128K    | `General`   | ~0.63s  |
+| `openai/gpt-oss-120b:free`                | 131K    | `General`   | ~0.7s   |
+| `openai/gpt-oss-20b:free`                 | 131K    | `Code`      | ~0.9s   |
 
 ### [FastRouter](https://fastrouter.ai)
 
