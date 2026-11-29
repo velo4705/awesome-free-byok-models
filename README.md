@@ -52,7 +52,7 @@ Providers offering the strongest verified free tiers across different trade-offs
 
 Providers that replenish their free tier on a fixed cycle -- daily, weekly, or monthly quotas of credits or tokens.
 
-Filtered for coding and general chat capability across 40 Replenishable providers.
+Filtered for coding and general chat capability across 39 Replenishable providers.
 
 <strong>Jump to a provider or hub:</strong>
 
@@ -72,7 +72,6 @@ Filtered for coding and general chat capability across 40 Replenishable provider
   <li><a href="#groq-api">Groq API</a></li>
   <li><a href="#helixmind">HelixMind</a></li>
   <li><a href="#intern-ai">Intern AI</a></li>
-  <li><a href="#iteracompute">IteraCompute</a></li>
   <li><a href="#kenari-ai">Kenari AI</a></li>
   <li><a href="#kilo-gateway">Kilo Gateway</a></li>
   <li><a href="#literouter">LiteRouter</a></li>
@@ -483,23 +482,6 @@ Intern AI is the official API from Shanghai AI Laboratory for the InternLM model
 | :----------------------- | ------- | ----------- | ------- |
 | `intern-latest`          | 256K    | `General`   | ~1.0s   |
 | `intern-s2`              | 256K    | `Reasoning` | ~1.0s   |
-
-### [IteraCompute](https://iteracompute.com)
-
-IteraCompute is an OpenAI-compatible inference hub currently offering a single free model. The free tier provides 30M tokens per month at 160,000 TPM with a 128,000-token context limit -- a high-volume allowance, though the sole free model took 58 seconds to return its first token in verification. IteraCompute currently has 1 models verified.
-
-| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
-| :--------- | :--------- | :----- | :------------- | :-------------- |
-| **Status** | ✅          | ✅      | ✅              | ⚠️              |
-
-🎁 **Free Tier Quota:** 30M tokens/month / 160K TPM / 128K context
-
-🔗 **Base URL:** `https://api.iteracompute.com/v1`
-
-✅ **Verified:** November 29, 2026
-| Free Model            | Context | Best For  | Latency  |
-| :-------------------- | ------- | --------- | -------- |
-| `qwen/qwen3.8-27b`    | 128K    | `General` | ~58.47s  |
 
 ### [Kenari AI](https://kenari.id)
 
