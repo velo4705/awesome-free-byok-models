@@ -358,7 +358,7 @@ FreeInference is a research-backed inference hub providing access to models from
 | :--------- | :--------- | :----- | :------------- | :-------------- |
 | **Status** | ✅          | ✅      | ✅              | ✅               |
 
-🎁 **Free Tier Quota:** $2 CPD / 2 Max Concurrent Requests
+🎁 **Free Tier Quota:** $8 CPD / 2 Max Concurrent Requests
 
 🔗 **Base URL:** `https://freeinference.org/v1`
 
@@ -1145,7 +1145,7 @@ Zylo API is a unified inference hub providing access to models from DeepSeek, NV
 
 Providers with no replenishing cycle -- use their free models as much as you want; the cost never rises above **$0**.
 
-Filtered for coding and general chat capability across 14 Non-Replenishable providers.
+Filtered for coding and general chat capability across 13 Non-Replenishable providers.
 
 <strong>Jump to a provider or hub:</strong>
 
@@ -1159,7 +1159,6 @@ Filtered for coding and general chat capability across 14 Non-Replenishable prov
   <li><a href="#fastrouter">FastRouter</a></li>
   <li><a href="#llmtr">LLMTR</a></li>
   <li><a href="#munito-ai">Munito AI</a></li>
-  <li><a href="#odirouter">Odirouter</a></li>
   <li><a href="#openrouter">OpenRouter</a></li>
   <li><a href="#opper">Opper</a></li>
   <li><a href="#requesty">Requesty</a></li>
@@ -1367,26 +1366,7 @@ Munito AI is an EU-based LLM provider that provides access to a variety of speci
 | `google/gemma-4-12b`                       | 128K    | `General`   | ~0.7s   |
 | `deepseek-ai/deepseek-v4.1-flash-1017`     | 128K    | `Reasoning` | ~7.5s   |
 
-### [Odirouter](https://odirouter.ai)
-
-Odirouter is an API router in Russia, providing a pool of free-tier models from Anthropic, Google, Qwen, MiniMax, and OpenAI through an OpenAI-compatible endpoint. Models are exposed with a `free-` prefix -- which provides about 100 Requests/day. Odirouter currently has 5 models verified.
-
-| Capability | Tool Calls | Schema | Error Handling  | Rate Limit Safe |
-| :--------- | :--------- | :----- | :-------------- | :-------------- |
-| **Status** | ✅          | ✅      | ⚠️              | ⚠️              |
-
-🎁 **Free Tier Quota:** 5 RPM / 50 RPD / Free Models Only / 2 Parallel Multimodal Queries
-
-🔗 **Base URL:** `https://api.odirouter.ai/v1`
-
-✅ **Verified:** December 04, 2026
-| Free Model                       | Context | Best For    | Latency |
-| :------------------------------- | ------- | ----------- | ------- |
-| `free-gemini-3-flash-preview`    | 1M      | `General`   | ~12.54s |
-| `free-gemini-3.1-flash-lite`     | 1M      | `General`   | ~6.83s  |
-| `free-minimax-m2.5`              | 200K    | `Reasoning` | ~1.71s  |
-| `free-qwen3.5-flash`             | 128K    | `General`   | ~2.59s  |
-| `free-qwen3.5-plus`              | 256K    | `Reasoning` | ~2.0s   |
+<!-- Odirouter is temporarily unavailable due to closing of New Registrations. Will be opened soon. -->
 
 ### [OpenRouter](https://openrouter.ai)
 
