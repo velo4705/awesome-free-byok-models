@@ -52,7 +52,7 @@ Providers offering the strongest verified free tiers across different trade-offs
 
 Providers that replenish their free tier on a fixed cycle -- daily, weekly, or monthly quotas of credits or tokens.
 
-Filtered for coding and general chat capability across 39 Replenishable providers.
+Filtered for coding and general chat capability across 41 Replenishable providers.
 
 <strong>Jump to a provider or hub:</strong>
 
@@ -69,9 +69,11 @@ Filtered for coding and general chat capability across 39 Replenishable provider
   <li><a href="#freeinference">FreeInference</a></li>
   <li><a href="#gonka-broker">Gonka Broker</a></li>
   <li><a href="#google-gemini">Google Gemini</a></li>
+  <li><a href="#grexlabs">GrexLabs</a></li>
   <li><a href="#groq-api">Groq API</a></li>
   <li><a href="#helixmind">HelixMind</a></li>
   <li><a href="#intern-ai">Intern AI</a></li>
+  <li><a href="#kado-ai">Kado AI</a></li>
   <li><a href="#kenari-ai">Kenari AI</a></li>
   <li><a href="#kilo-gateway">Kilo Gateway</a></li>
   <li><a href="#literouter">LiteRouter</a></li>
@@ -427,6 +429,39 @@ Gemini offers large context windows on paper, but the free tier's **rate limits 
 | `models/gemini-robotics-er-2-preview`                    | 256K    | `Reasoning` | ~2.5s   |
 | `models/gemma-4-26b-a4b-it`                              | 32K     | `General`   | ~1.5s   |
 
+### [GrexLabs](https://grexlabs.in/dashboard)
+
+GrexLabs is an inference gateway offering free models through an OpenAI-compatible endpoint. The free tier provides 1,000 requests per day for free models only. GrexLabs currently has 17 models verified.
+
+| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
+| :--------- | :--------- | :----- | :------------- | :-------------- |
+| **Status** | ✅          | ✅      | ✅              | ✅               |
+
+🎁 **Free Tier Quota:** 1,000 RPD / Free Models only
+
+🔗 **Base URL:** `https://www.grexlabs.in/api/v1`
+
+✅ **Verified:** December 05, 2026
+| Free Model                                           | Context | Best For    | Latency |
+| :--------------------------------------------------- | ------- | ----------- | ------- |
+| `auto:free`                                          | Varies  | `General`   | ~1.93s  |
+| `deepseek/deepseek-v4:free`                          | 128K    | `Reasoning` | ~6.35s  |
+| `nvidia/nemotron-3-ultra-550b:free`                  | 1M      | `General`   | ~1.53s  |
+| `meta/llama-3-70b:free`                              | 128K    | `General`   | ~6.7s   |
+| `mistralai/mistral-small-2409:free`                  | 128K    | `General`   | ~2.05s  |
+| `meta/llama-4-maverick:free`                         | 1M      | `General`   | ~6.74s  |
+| `moonshotai/kimi-k4:free`                            | 128K    | `Reasoning` | ~6.94s  |
+| `zhipu/glm-5.3:free`                                 | 128K    | `General`   | ~8.29s  |
+| `deepseek/deepseek-r2:free`                          | 128K    | `Reasoning` | ~7.06s  |
+| `nvidia/nemotron-3-ultra-550b-a55b:free`             | 1M      | `General`   | ~1.59s  |
+| `baidu/ernie-5.5-flash-preview:free`                 | 128K    | `General`   | ~6.56s  |
+| `nvidia/nemotron-3.5-lightning:free`                 | 262K    | `General`   | ~7.28s  |
+| `particle-ai/particle-1:free`                        | 128K    | `General`   | ~8.23s  |
+| `inclusionai/ling-3.2-flash:free`                    | 128K    | `General`   | ~1.54s  |
+| `recursive/flint-v1.0:free`                          | 128K    | `General`   | ~6.37s  |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 1M      | `Reasoning` | ~7.51s  |
+| `google/gemma-4-31b-it:free`                         | 32K     | `General`   | ~2.2s   |
+
 ### [Groq API](https://console.groq.com)
 
 Groq provides low-latency inference. The free tier offers 30 RPM with replenishable daily credits -- enough for most use cases. Verification measures sub-300ms latency. Groq API currently has 4 models verified.
@@ -484,6 +519,28 @@ Intern AI is the official API from Shanghai AI Laboratory for the InternLM model
 | :----------------------- | ------- | ----------- | ------- |
 | `intern-latest`          | 256K    | `General`   | ~1.0s   |
 | `intern-s2`              | 256K    | `Reasoning` | ~1.0s   |
+
+### [Kado AI](https://kado.so)
+
+Kado AI is an inference service offering free models through an OpenAI-compatible endpoint. The free tier provides 60 RPM with a soft cap of 200 requests per day and a hard cap of 1,000 requests per day. Kado AI currently has 2 models verified.
+
+| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
+| :--------- | :--------- | :----- | :------------- | :-------------- |
+| **Status** | ✅          | ✅      | ✅              | ✅               |
+
+🎁 **Free Tier Quota:** 60 RPM / 200 RPD (Soft) / 1,000 RPD (Hard)
+
+🔗 **Base URL:** `https://api.kado.so/v1`
+
+✅ **Verified:** December 05, 2026
+
+> [!IMPORTANT]
+> Requires a `safety_identifier` on every request -- any string of 4 to 128 characters. Do not use emails, phone numbers, or other personally identifiable information.
+
+| Free Model      | Context | Best For  | Latency |
+| :-------------- | ------- | --------- | ------- |
+| `kado`          | Varies  | `General` | ~0.97s  |
+| `kado-overflow` | Varies  | `General` | ~1.69s  |
 
 ### [Kenari AI](https://kenari.id)
 
@@ -1145,7 +1202,7 @@ Zylo API is a unified inference hub providing access to models from DeepSeek, NV
 
 Providers with no replenishing cycle -- use their free models as much as you want; the cost never rises above **$0**.
 
-Filtered for coding and general chat capability across 13 Non-Replenishable providers.
+Filtered for coding and general chat capability across 15 Non-Replenishable providers.
 
 <strong>Jump to a provider or hub:</strong>
 
@@ -1156,6 +1213,7 @@ Filtered for coding and general chat capability across 13 Non-Replenishable prov
   <li><a href="#auriko">Auriko</a></li>
   <li><a href="#bazaarlink">BazaarLink</a></li>
   <li><a href="#dgrid">DGrid</a></li>
+  <li><a href="#electra-api-makululinux">Electra API (MakuluLinux)</a></li>
   <li><a href="#fastrouter">FastRouter</a></li>
   <li><a href="#llmtr">LLMTR</a></li>
   <li><a href="#munito-ai">Munito AI</a></li>
@@ -1293,6 +1351,23 @@ DGrid is a lightweight inference gateway offering free models through an OpenAI-
 | `meta-llama/llama-3.3-70b-instruct:free`  | 128K    | `General`   | ~0.63s  |
 | `openai/gpt-oss-120b:free`                | 131K    | `General`   | ~0.7s   |
 | `openai/gpt-oss-20b:free`                 | 131K    | `Code`      | ~0.9s   |
+
+### [Electra API (MakuluLinux)](https://makululinux.us/)
+
+Electra API is a free inference service from MakuluLinux offering a single model through an OpenAI-compatible endpoint. The free tier provides 50 requests per day. Electra API (MakuluLinux) currently has 1 model verified.
+
+| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
+| :--------- | :--------- | :----- | :------------- | :-------------- |
+| **Status** | ✅          | ✅      | ✅              | ✅               |
+
+🎁 **Free Tier Quota:** 50 RPD
+
+🔗 **Base URL:** `https://makululinux.us:2007/v1`
+
+✅ **Verified:** December 05, 2026
+| Free Model     | Context | Best For  | Latency |
+| :------------- | ------- | --------- | ------- |
+| `electra-free` | Varies  | `General` | ~9.23s  |
 
 ### [FastRouter](https://fastrouter.ai)
 
