@@ -52,7 +52,7 @@ Providers offering the strongest verified free tiers across different trade-offs
 
 Providers that replenish their free tier on a fixed cycle -- daily, weekly, or monthly quotas of credits or tokens.
 
-Filtered for coding and general chat capability across 43 Replenishable providers.
+Filtered for coding and general chat capability across 42 Replenishable providers.
 
 <strong>Jump to a provider or hub:</strong>
 
@@ -90,15 +90,14 @@ Filtered for coding and general chat capability across 43 Replenishable provider
   <li><a href="#pooled-ai">Pooled AI</a></li>
   <li><a href="#routeway-ai">Routeway AI</a></li>
   <li><a href="#sea-lion">SEA-LION</a></li>
-  <li><a href="#simplellm">SimpleLLM</a></li>
   <li><a href="#synap">Synap</a></li>
   <li><a href="#tokenharbor">TokenHarbor</a></li>
   <li><a href="#tokenreply">TokenReply</a></li>
   <li><a href="#typhoon-ai">Typhoon AI</a></li>
   <li><a href="#void-ai">Void AI</a></li>
+  <li><a href="#vaaya-ai">Vaaya AI</a></li>
   <li><a href="#xkiro-ai">xKiro AI</a></li>
   <li><a href="#zhipu-ai">Zhipu AI</a></li>
-  <li><a href="#zydit-ai">Zydit AI</a></li>
   <li><a href="#zylo-api">Zylo API</a></li>
 </ul>
 
@@ -951,24 +950,6 @@ SEA-LION is a family of Southeast Asian language models by AI Singapore, offerin
 | `aisingapore/Qwen-SEA-LION-v5-27B`                  | 128K    | `General`   | ~1.7s   |
 | `aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4` | 256K    | `General`   | ~5.5s   |
 
-### [SimpleLLM](https://app.simplellm.eu/dashboard)
-
-SimpleLLM is an OpenAI-compatible gateway serving free models from Google, Meta, and others. The free tier provides 100 requests/hour, 1,000 requests/day, 50,000 tokens/hour, and 500,000 tokens/day -- generous daily allowances that reset automatically, so it is one of the easier tiers to plan around. SimpleLLM currently has 2 models verified.
-
-| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
-| :--------- | ---------- | ------ | -------------- | --------------- |
-| **Status** | ⚠️         | ⚠️     | ✅              | ✅               |
-
-🎁 **Free Tier Quota:** 100 RPH / 1,000 RPD / 50,000 TPH / 500,000 TPD
-
-🔗 **Base URL:** `https://api.simplellm.eu/v1`
-
-✅ **Verified:** December 13, 2026
-| Free Model              | Context | Best For  | Latency |
-| :---------------------- | ------- | --------- | ------- |
-| `gemma-4-E4B`           | 32K     | `General` | ~1.33s  |
-| `Llama-3.1-8B-Instruct` | 128K    | `General` | ~4.92s  |
-
 ### [Synap](https://synap.linkrra.com/ai)
 
 Synap provides free access to qwen3-coder-30b through an OpenAI-compatible endpoint. The free tier offers API models only with 100,000 TPD. Synap currently has 1 models verified.
@@ -1128,6 +1109,27 @@ Void AI is an inference hub offering models from OpenAI, Google, DeepSeek, Qwen,
 | `sonar-pro`                      | 200K    | `General`   | ~1.7s   |
 | `sonar-reasoning-pro`            | 200K    | `Reasoning` | ~1.7s   |
 
+### [Vaaya AI](https://vaaya.ai/)
+
+Vaaya AI is an inference service offering free models through an OpenAI-compatible endpoint. The free tier provides 200,000 tokens per day at 30 RPM, with daily resets. Vaaya AI currently has 5 models verified.
+
+| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
+| :--------- | :--------- | :----- | :------------- | :-------------- |
+| **Status** | ✅          | ✅      | ✅              | ✅               |
+
+🎁 **Free Tier Quota:** 200,000 TPD / 30 RPM / Daily Resets
+
+🔗 **Base URL:** `https://vaaya.ai/api/llm/v1`
+
+✅ **Verified:** December 13, 2026
+| Free Model                                | Context | Best For    | Latency |
+| :---------------------------------------- | ------- | ----------- | ------- |
+| `vaaya/free`                              | Varies  | `General`   | ~2.33s  |
+| `openai/gpt-oss-120b:free`                | 131K    | `General`   | ~2.48s  |
+| `deepseek/deepseek-v4-flash:free`         | 128K    | `Reasoning` | ~1.5s   |
+| `google/gemma-4-26b-a4b-it:free`          | 32K     | `General`   | ~1.84s  |
+| `openai/gpt-oss-20b:free`                 | 131K    | `Code`      | ~1.74s  |
+
 ### [xKiro AI](https://xkiro.com)
 
 xKiro AI is an API gateway offering free models from DeepSeek, Qwen, Mistral, MiniMax and more via an OpenAI-compatible API. The free tier offers 5M TPD for free models. xKiro AI currently has 43 models verified.
@@ -1205,25 +1207,6 @@ Zhipu AI is a Chinese AI company developing the GLM family of foundation models.
 | `glm-4.7-flash` | 128K    | `General`  | ~2.4s   |
 | `glm-4.5-flash` | 128K    | `Fallback` | ~0.7s   |
 
-### [Zydit AI](https://zydit.in)
-
-Zydit AI is an API gateway offering free models via an OpenAI-compatible API. The free tier provides unlimited requests at 10 RPM for free models (v3 endpoints). Zydit AI currently has 3 models verified.
-
-| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
-| :--------- | :--------- | :----- | :------------- | :-------------- |
-| **Status** | ✅          | ✅      | ✅              | ✅               |
-
-🎁 **Free Tier Quota:** Unlimited Requests / 10 RPM / Free models only (For v3 endpoints)
-
-🔗 **Base URL:** `https://api.zydit.in/v3`
-
-✅ **Verified:** December 13, 2026
-| Free Model                           | Context | Best For    | Latency |
-| :----------------------------------- | ------- | ----------- | ------- |
-| `deepseek-r1:latest`                 | 128K    | `Reasoning` | ~6.70s  |
-| `dolphin3:latest`                    | 128K    | `General`   | ~3.86s  |
-| `gemma4-31b-it-pro`                  | 256K    | `General`   | ~5.35s  |
-
 ### [Zylo API](https://zyloai.net)
 
 Zylo API is a unified inference hub providing access to models from DeepSeek, NVIDIA, Mistral, MiniMax, Qwen, GLM, and Google through an OpenAI-compatible endpoint. The free tier offers 10 RPM with 7,200 requests and 200,000 tokens per day -- which is sustained for light coding or general use cases. Zylo API currently has 7 models verified.
@@ -1253,7 +1236,7 @@ Zylo API is a unified inference hub providing access to models from DeepSeek, NV
 
 Providers with no replenishing cycle -- use their free models as much as you want; the cost never rises above **$0**.
 
-Filtered for coding and general chat capability across 15 Non-Replenishable providers.
+Filtered for coding and general chat capability across 16 Non-Replenishable providers.
 
 <strong>Jump to a provider or hub:</strong>
 
@@ -1266,6 +1249,7 @@ Filtered for coding and general chat capability across 15 Non-Replenishable prov
   <li><a href="#dgrid">DGrid</a></li>
   <li><a href="#electra-api-makululinux">Electra API (MakuluLinux)</a></li>
   <li><a href="#fastrouter">FastRouter</a></li>
+  <li><a href="#inpherio-ai">Inpherio AI</a></li>
   <li><a href="#llmtr">LLMTR</a></li>
   <li><a href="#munito-ai">Munito AI</a></li>
   <li><a href="#openrouter">OpenRouter</a></li>
@@ -1441,6 +1425,29 @@ FastRouter is a lightweight inference hub offering models with a `:free` suffix 
 | `openai/gpt-oss-120b:free`         | 131K    | `General` | ~0.92s  |
 | `openai/gpt-oss-20b:free`          | 131K    | `Code`    | ~1.06s  |
 | `sarvam/sarvam-105b:free`          | 128K    | `General` | ~1.34s  |
+
+### [Inpherio AI](https://inpherio.co.uk/v1)
+
+Inpherio AI is an inference service offering free models through an OpenAI-compatible endpoint. The free tier provides 10 requests per hour per model and 25 requests per day with 1 concurrent request. Inpherio AI currently has 3 models verified.
+
+| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
+| :--------- | :--------- | :----- | :------------- | :-------------- |
+| **Status** | ✅          | ✅      | ✅              | ✅               |
+
+🎁 **Free Tier Quota:** 10 RPH per model / 25 RPD / 1 concurrent request
+
+🔗 **Base URL:** `https://inpherio.co.uk/v1`
+
+✅ **Verified:** December 13, 2026
+
+> [!IMPORTANT]
+> Activating free models requires **two-factor authentication**.
+
+| Free Model     | Context | Best For  | Latency |
+| :------------- | ------- | --------- | ------- |
+| `falcon3:1b`   | 8K      | `General` | ~7.57s  |
+| `qwen2.5:0.5b` | 32K     | `General` | ~5.74s  |
+| `smollm2:360m` | 8K      | `General` | ~6.46s  |
 
 ### [LLMTR](https://llmtr.com)
 
