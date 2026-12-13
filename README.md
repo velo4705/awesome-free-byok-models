@@ -114,7 +114,7 @@ AION Labs provides storytelling-optimized models through an OpenAI-compatible AP
 
 🔗 **Base URL:** `https://api.aionlabs.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                       | Context | Best For   | Latency |
 | :------------------------------- | ------- | ---------- | ------- |
 | `aion-labs/aion-2.0`             | 128K    | `General`  | ~1.4s   |
@@ -135,7 +135,7 @@ AnyAPI is a unified API gateway providing access to 400+ models from OpenAI, Ant
 
 🔗 **Base URL:** `https://api.anyapi.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                           | Context | Best For    | Latency |
 | :--------------------------------------------------- | ------- | ----------- | ------- |
 | `dots-studio/dots-3-note-preview:free`               | 32K     | `General`   | ~1.6s   |
@@ -156,7 +156,7 @@ Bee By HEOSSI provides free access to its cell models through an OpenAI-compatib
 
 🔗 **Base URL:** `https://api.bee.heossi.com/bee`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                | Context | Best For  | Latency |
 | :------------------------ | ------- | --------- | ------- |
 | `bee-cell`                | 32K     | `General` | ~11.3s  |
@@ -174,7 +174,7 @@ cheapllm.shop serves DeepSeek V4.1 Flash 1017 and Qwen4 35B A3B through OpenAI-c
 
 🔗 **Base URL:** `https://cheapllm.shop/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                 | Context | Best For    | Latency |
 | :------------------------- | ------- | ----------- | ------- |
 | `qwen4-35b-a3b`            | 256K    | `Code`      | ~1.33s  |
@@ -192,7 +192,7 @@ Cloudflare Workers AI runs models on Cloudflare's global edge network using serv
 
 🔗 **Base URL:** `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1` (replace `{account_id}` with your Cloudflare account ID)
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 
 > [!IMPORTANT]
 > **Two API paths:** The `/chat/completions` endpoint takes standard `"messages"` (OpenAI-compatible). The legacy `/run/{model}` endpoint uses `"prompt"` instead -- make sure your tool targets the right one.
@@ -228,7 +228,7 @@ Cohere focuses on enterprise-grade NLP with their Command model family -- built 
 
 🔗 **Base URL:** `https://api.cohere.com/v2`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                    | Context | Best For    | Latency |
 | :---------------------------- | ------- | ----------- | ------- |
 | `command-a-03-2025`           | 256K    | `Agent`     | ~0.55s  |
@@ -255,7 +255,7 @@ ElectronHub is a credit-based inference hub offering an enormous catalog of mode
 
 🔗 **Base URL:** `https://api.electronhub.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                               | Context | Best For    | Latency |
 | :--------------------------------------- | ------- | ----------- | ------- |
 | `auto`                                   | 128K    | `General`   | ~2.67s  |
@@ -316,7 +316,7 @@ EvolveX is a lightweight inference hub offering models from Google, Meta, MiniMa
 
 🔗 **Base URL:** `https://api.evolvex.gg/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                      | Context | Best For      | Latency |
 | :---------------------------------------------- | ------- | ------------- | ------- |
 | `claude-haiku-4-5`                              | 200K    | `General`     | ~2.5s   |
@@ -347,7 +347,7 @@ FortyTwo is an inference service offering free models through an OpenAI-compatib
 
 🔗 **Base URL:** `https://api.fortytwo.network/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                               | Context | Best For    | Latency |
 | :--------------------------------------- | ------- | ----------- | ------- |
 | `deepseek/deepseek-v4.1-flash-1017:free` | 128K    | `Reasoning` | ~7.97s  |
@@ -364,7 +364,7 @@ Free.ai is a lightweight inference service offering self-hosted models via an Op
 
 🔗 **Base URL:** `https://api.free.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model   | Context | Best For  | Latency |
 | :----------- | ------- | --------- | ------- |
 | `qwen-vl`    | 32K     | `Vision`  | ~2.31s  |
@@ -374,7 +374,7 @@ Free.ai is a lightweight inference service offering self-hosted models via an Op
 
 ### [FreeInference](https://freeinference.org)
 
-FreeInference is a research-backed inference hub providing access to models from GLM, MiniMax, Qwen, and DeepSeek through an OpenAI-compatible endpoint. The free tier offers $20 in daily credits with 2 concurrent requests. FreeInference currently has 3 models verified.
+FreeInference is a research-backed inference hub providing access to models from GLM, MiniMax, Qwen, and DeepSeek through an OpenAI-compatible endpoint. The free tier offers $20 in daily credits with 2 concurrent requests. FreeInference currently has 4 models verified.
 
 | Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
 | :--------- | :--------- | :----- | :------------- | :-------------- |
@@ -384,7 +384,7 @@ FreeInference is a research-backed inference hub providing access to models from
 
 🔗 **Base URL:** `https://freeinference.org/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 
 > [!IMPORTANT]
 > **Non-Harvard users:** New accounts go through a manual review before they're ready to use.
@@ -394,6 +394,7 @@ FreeInference is a research-backed inference hub providing access to models from
 | `deepseek-v4-flash`  | 1M      | `Reasoning` | ~1.27s  |
 | `glm-5.3-flash`      | 128K    | `General`   | ~1.3s   |
 | `qwen3.6-35b`        | 262K    | `Code`      | ~1.12s  |
+| `qwen4-35b-a3b`      | 262K    | `Code`      | ~3.0s   |
 
 ### [Gonka Broker](https://gonkabroker.com/)
 
@@ -407,7 +408,7 @@ Gonka Broker is a proxy gateway routing requests to providers through a single O
 
 🔗 **Base URL:** `https://proxy.gonkabroker.com/v1/`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 
 > [!IMPORTANT]
 > Requires **Phone Verification** to access free monthly tokens.
@@ -430,7 +431,7 @@ Gemini offers large context windows on paper, but the free tier's **rate limits 
 
 🔗 **Base URL:** `https://generativelanguage.googleapis.com/v1beta`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                               | Context | Best For    | Latency |
 | :------------------------------------------------------- | ------- | ----------- | ------- |
 | `models/gemini-2.5-flash`                                | 1M      | `Fallback`  | ~1.1s   |
@@ -462,7 +463,7 @@ GrexLabs is an inference gateway offering free models through an OpenAI-compatib
 
 🔗 **Base URL:** `https://www.grexlabs.in/api/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                           | Context | Best For    | Latency |
 | :--------------------------------------------------- | ------- | ----------- | ------- |
 | `auto:free`                                          | Varies  | `General`   | ~1.93s  |
@@ -495,7 +496,7 @@ Groq provides low-latency inference. The free tier offers 30 RPM with replenisha
 
 🔗 **Base URL:** `https://api.groq.com/openai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                  | Context | Best For   | Latency |
 | :------------------------------------------ | ------- | ---------- | ------- |
 | `allam-2-7b`                                | 131K    | `Fallback` | ~0.2s   |
@@ -515,7 +516,7 @@ HelixMind is a lightweight inference hub offering a small set of free models fro
 
 🔗 **Base URL:** `https://helixmind.online/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                        | Context | Best For    | Latency |
 | :-------------------------------- | ------- | ----------- | ------- |
 | `qwen3.6-35b-a3b`                 | 262K    | `General`   | ~2.0s   |
@@ -535,7 +536,7 @@ Intern AI is the official API from Shanghai AI Laboratory for the InternLM model
 
 🔗 **Base URL:** `https://chat.intern-ai.org.cn/api/v1/`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model               | Context | Best For    | Latency |
 | :----------------------- | ------- | ----------- | ------- |
 | `intern-latest`          | 256K    | `General`   | ~1.0s   |
@@ -553,7 +554,7 @@ Kado AI is an inference service offering free models through an OpenAI-compatibl
 
 🔗 **Base URL:** `https://api.kado.so/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 
 > [!IMPORTANT]
 > Requires a `safety_identifier` on every request -- any string of 4 to 128 characters. Do not use emails, phone numbers, or other personally identifiable information.
@@ -575,7 +576,7 @@ Kenari AI provides free access to a curated set of models through an OpenAI-comp
 
 🔗 **Base URL:** `https://kenari.id/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                          | Context | Best For    | Latency |
 | :-------------------------------------------------- | ------- | ----------- | ------- |
 | `beam-1-0-contributor:free`                         | 128K    | `General`   | ~2.6s   |
@@ -600,7 +601,7 @@ Kilo Gateway is a coding-agent platform that proxies free models from OpenRouter
 
 🔗 **Base URL:** `https://api.kilo.ai/api/gateway`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                           | Context | Best For    | Latency |
 | :--------------------------------------------------- | ------- | ----------- | ------- |
 | `meta/muse-ember-1.1:free`                           | 128K    | `General`   | ~1.5s   |
@@ -622,7 +623,7 @@ LiteRouter is a lightweight inference hub offering free models from OpenAI, Deep
 
 🔗 **Base URL:** `https://api.literouter.com/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                   | Context | Best For    | Latency |
 | :------------------------------------------- | ------- | ----------- | ------- |
 | `deepseek-flash-cheap:free`                  | 128K    | `Reasoning` | ~3.0s   |
@@ -677,7 +678,7 @@ LLM7.IO is a rising inference provider serving open-weight models via Llama.cpp 
 
 🔗 **Base URL:** `https://api.llm7.io/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                            | Context | Best For    | Latency |
 | :------------------------------------ | ------- | ----------- | ------- |
 | `codestral-latest`                    | 32K     | `Code`      | ~1.0s   |
@@ -695,7 +696,7 @@ MegaNova AI is a community-model inference hub offering fine-tuned variants of L
 
 🔗 **Base URL:** `https://api.meganova.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                              | Context | Best For  | Latency |
 | :------------------------------------------------------ | ------- | --------- | ------- |
 | `BruhzWater/Sapphira-L3.3-70b-0.1`                      | 65K     | `General` | ~1.5s   |
@@ -716,7 +717,7 @@ Merkium is a small independent AI lab offering an OpenAI-compatible API with fre
 
 🔗 **Base URL:** `https://chat.merkium.nl/api/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model        | Context | Best For  | Latency |
 | :---------------- | :------ | :-------- | :------ |
 | `ganymede-1.1`    | 1M      | `General` | ~1.9s   |
@@ -735,7 +736,7 @@ Mixlayer is an inference platform for open-source AI models with an OpenAI-compa
 
 🔗 **Base URL:** `https://models.mixlayer.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model             | Context | Best For  | Latency |
 | :--------------------- | ------- | --------- | ------- |
 | `qwen/qwen3.5-4b-free` | 131K    | `General` | ~1.0s   |
@@ -743,7 +744,7 @@ Mixlayer is an inference platform for open-source AI models with an OpenAI-compa
 
 ### [Naga AI](https://naga.ac)
 
-Naga AI is a lightweight inference hub offering a small set of free models from NVIDIA and Meta through an OpenAI-compatible endpoint. The free tier provides 10 RPM with 100 requests per day -- a very tight cap that limits it to occasional queries and quick debugging. Naga AI currently has 10 models verified.
+Naga AI is a lightweight inference hub offering a small set of free models from NVIDIA and Meta through an OpenAI-compatible endpoint. The free tier provides 10 RPM with 100 requests per day -- a very tight cap that limits it to occasional queries and quick debugging. Naga AI currently has 9 models verified.
 
 | Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
 | :--------- | :--------- | :----- | :------------- | :-------------- |
@@ -753,7 +754,7 @@ Naga AI is a lightweight inference hub offering a small set of free models from 
 
 🔗 **Base URL:** `https://api.naga.ac/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                           | Context | Best For    | Latency |
 | :--------------------------------------------------- | ------- | ----------- | ------- |
 | `google/gemma-4-26b-a4b-it:free`                     | 32K     | `General`   | ~1.5s   |
@@ -764,7 +765,6 @@ Naga AI is a lightweight inference hub offering a small set of free models from 
 | `nvidia/nemotron-3-ultra-550b-a55b:free`             | 1M      | `General`   | ~1.07s  |
 | `nvidia/nemotron-3.5-lightning:free`                 | 262K    | `General`   | ~1.6s   |
 | `nvidia/nemotron-3.5-super-vl:free`                  | 262K    | `Vision`    | ~0.9s   |
-| `particle-ai/particle-1:free`                        | 128K    | `General`   | ~1.5s   |
 | `recursive/flint-v1.1:free`                          | 128K    | `General`   | ~1.5s   |
 
 ### [NVIDIA NIM](https://build.nvidia.com)
@@ -779,7 +779,7 @@ NVIDIA NIM is NVIDIA's free API catalog offering 100+ models from DeepSeek, Meta
 
 🔗 **Base URL:** `https://integrate.api.nvidia.com/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 
 > [!IMPORTANT]
 > May require **Phone verification** to generate an API Key.
@@ -809,7 +809,7 @@ Orcarouter is an API gateway offering free models via an OpenAI-compatible API. 
 
 🔗 **Base URL:** `https://api.orcarouter.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                          | Context | Best For    | Latency |
 | :---------------------------------- | ------- | ----------- | ------- |
 | `deepseek/deepseek-v4-flash-free`   | 1M      | `General`   | ~1.62s  |
@@ -831,7 +831,7 @@ Poixe AI is a unified API gateway aggregating models from OpenAI, Anthropic, Goo
 
 🔗 **Base URL:** `https://api.poixe.com/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                             | Context | Best For    | Latency |
 | :------------------------------------- | ------- | ----------- | ------- |
 | `qwen3-14b:free`                       | 128K    | `General`   | ~2.49s  |
@@ -858,8 +858,7 @@ Poixe AI is a unified API gateway aggregating models from OpenAI, Anthropic, Goo
 | `gpt-4.1-mini:free`                    | 1M      | `Code`      | ~3.52s  |
 | `gpt-4o-mini-2024-07-18:free`          | 128K    | `General`   | ~1.0s   |
 | `gpt-4o-mini:free`                     | 128K    | `General`   | ~1.78s  |
-| `gpt-oss-120b:free`                    | 128K    | `General`   | ~1.16s  |
-| `gpt-oss-20b:free`                     | 128K    | `Reasoning` | ~0.86s  |
+| `gpt-oss-20b:free`                     | 131K    | `General`   | ~0.86s  |
 | `grok-3-beta:free`                     | 131K    | `Reasoning` | ~3.4s   |
 | `grok-3-mini-beta:free`                | 131K    | `Reasoning` | ~3.4s   |
 | `grok-3-mini:free`                     | 131K    | `Reasoning` | ~3.4s   |
@@ -884,7 +883,7 @@ PLaMo API is an inference service from Preferred AI offering free models through
 
 🔗 **Base URL:** `https://api.platform.preferredai.jp/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model           | Context | Best For  | Latency |
 | :------------------- | ------- | --------- | ------- |
 | `plamo-3.0-prime`    | 128K    | `General` | ~0.99s  |
@@ -902,7 +901,7 @@ Pooled AI is a lightweight inference hub offering official MiniMax models throug
 
 🔗 **Base URL:** `https://ai.pooled.dev/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                | Context | Best For    | Latency |
 | :------------------------ | ------- | ----------- | ------- |
 | `MiniMax-M2.5-Official`   | 200K    | `General`   | ~2.58s  |
@@ -921,7 +920,7 @@ Routeway is a unified API gateway offering free models through a `:free` model s
 
 🔗 **Base URL:** `https://api.routeway.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                          | Context | Best For    | Latency |
 | :---------------------------------- | ------- | ----------- | ------- |
 | `gemma-4-26b-a4b-it-chimerax:free`  | 32K     | `General`   | ~1.5s   |
@@ -942,7 +941,7 @@ SEA-LION is a family of Southeast Asian language models by AI Singapore, offerin
 
 🔗 **Base URL:** `https://api.sea-lion.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                          | Context | Best For    | Latency |
 | :-------------------------------------------------- | ------- | ----------- | ------- |
 | `aisingapore/Gemma-SEA-LION-v4-27B-IT`              | 131K    | `General`   | ~1.64s  |
@@ -964,7 +963,7 @@ SimpleLLM is an OpenAI-compatible gateway serving free models from Google, Meta,
 
 🔗 **Base URL:** `https://api.simplellm.eu/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model              | Context | Best For  | Latency |
 | :---------------------- | ------- | --------- | ------- |
 | `gemma-4-E4B`           | 32K     | `General` | ~1.33s  |
@@ -982,7 +981,7 @@ Synap provides free access to qwen3-coder-30b through an OpenAI-compatible endpo
 
 🔗 **Base URL:** `https://synap.linkrra.com/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 
 | Free Model        | Context | Best For  | Latency |
 | :---------------- | ------- | --------- | ------- |
@@ -990,7 +989,7 @@ Synap provides free access to qwen3-coder-30b through an OpenAI-compatible endpo
 
 ### [TokenHarbor](https://tokenharbor.ai)
 
-TokenHarbor provides free access to mimo and DeepSeek models through an OpenAI-compatible endpoint. The free tier offers 60 RPM with 1,800 RPH and a free allowance on a rolling 7-day period. TokenHarbor currently has 4 models verified.
+TokenHarbor provides free access to mimo and DeepSeek models through an OpenAI-compatible endpoint. The free tier offers 60 RPM with 1,800 RPH and a free allowance on a rolling 7-day period. TokenHarbor currently has 5 models verified.
 
 | Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
 | :--------- | :--------- | :----- | :------------- | :-------------- |
@@ -1000,13 +999,14 @@ TokenHarbor provides free access to mimo and DeepSeek models through an OpenAI-c
 
 🔗 **Base URL:** `https://tokenharbor.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                      | Context | Best For  | Latency |
 | :------------------------------ | ------- | --------- | ------- |
 | `mimo-v2.5:free`                | 128K    | `General` | ~4.27s  |
 | `deepseek-v4-flash:free`        | 128K    | `General` | ~2.5s   |
 | `deepseek-v4.1-flash:free`      | 128K    | `General` | ~1.92s  |
 | `mimo-v2.6-flash:free`          | 128K    | `General` | ~9.32s  |
+| `muse-ember-1.1:free`           | 128K    | `General` | ~1.5s   |
 
 ### [TokenReply](https://tokenreply.com)
 
@@ -1020,7 +1020,7 @@ TokenReply is a lightweight inference hub offering models from Google, DeepSeek,
 
 🔗 **Base URL:** `https://api.tokenreply.com/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                  | Context | Best For    | Latency |
 | :------------------------------------------ | ------- | ----------- | ------- |
 | `dots-3-note-preview`                       | 32K     | `General`   | ~1.85s  |
@@ -1060,7 +1060,7 @@ Typhoon AI is an inference service from OpenTyphoon offering a single free model
 
 🔗 **Base URL:** `https://api.opentyphoon.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                       | Context | Best For  | Latency |
 | :------------------------------- | ------- | --------- | ------- |
 | `typhoon-v2.5-30b-a3b-instruct`  | 128K    | `General` | ~26.97s |
@@ -1077,7 +1077,7 @@ Void AI is an inference hub offering models from OpenAI, Google, DeepSeek, Qwen,
 
 🔗 **Base URL:** `https://api.voidai.app/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 
 > [!IMPORTANT]
 > May require linking with your **Discord account** if your account is more than 90 days old, to get access to these basic models.
@@ -1140,7 +1140,7 @@ xKiro AI is an API gateway offering free models from DeepSeek, Qwen, Mistral, Mi
 
 🔗 **Base URL:** `https://api.xkiro.com/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                | Context | Best For      | Latency |
 | :---------------------------------------- | ------- | ------------- | ------- |
 | `cohere/aya-expanse-32b`                  | 256K    | `General`     | ~0.86s  |
@@ -1199,7 +1199,7 @@ Zhipu AI is a Chinese AI company developing the GLM family of foundation models.
 
 🔗 **Base URL:** `https://api.z.ai/api/paas/v4`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model      | Context | Best For   | Latency |
 | :-------------- | ------- | ---------- | ------- |
 | `glm-4.7-flash` | 128K    | `General`  | ~2.4s   |
@@ -1217,7 +1217,7 @@ Zydit AI is an API gateway offering free models via an OpenAI-compatible API. Th
 
 🔗 **Base URL:** `https://api.zydit.in/v3`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                           | Context | Best For    | Latency |
 | :----------------------------------- | ------- | ----------- | ------- |
 | `deepseek-r1:latest`                 | 128K    | `Reasoning` | ~6.70s  |
@@ -1236,7 +1236,7 @@ Zylo API is a unified inference hub providing access to models from DeepSeek, NV
 
 🔗 **Base URL:** `https://api.zyloai.net/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                        | Context | Best For    | Latency |
 | :-------------------------------- | ------- | ----------- | ------- |
 | `laguna-xs-2.1`                   | 128K    | `Code`      | ~1.9s   |
@@ -1287,7 +1287,7 @@ Agnes AI offers flash-tier and pro-tier models with generous daily limits and re
 
 🔗 **Base URL:** `https://apihub.agnes-ai.com/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model            | Context | Best For    | Latency |
 | :-------------------- | ------- | ----------- | ------- |
 | `agnes-2.5-flash`     | 512K    | `Fallback`  | ~0.7s   |
@@ -1305,7 +1305,7 @@ Concentrate AI provides free access to GPT-OSS and Apodex models through an Open
 
 🔗 **Base URL:** `https://api.concentrate.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model        | Context | Best For  | Latency |
 | :---------------- | ------- | --------- | ------- |
 | `gpt-oss-120b`    | 131K    | `General` | ~1.1s   |
@@ -1324,7 +1324,7 @@ APIShare is a community-driven API aggregator exposing free routes to open-weigh
 
 🔗 **Base URL:** `https://apishare.cc/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                   | Context | Best For      | Latency |
 | :------------------------------------------- | ------- | ------------- | ------- |
 | `ApiShare/zhipu/glm-5.2:free`                | 128K    | `General`     | ~3.80s  |
@@ -1350,7 +1350,7 @@ Auriko is a unified API gateway providing access to 100+ models from top provide
 
 🔗 **Base URL:** `https://api.auriko.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model       | Context | Best For  | Latency |
 | :--------------- | ------- | --------- | ------- |
 | `glm-4.5-flash`  | 200K    | `General` | ~2.8s   |
@@ -1369,7 +1369,7 @@ BazaarLink is a lightweight inference gateway offering free models via an OpenAI
 
 🔗 **Base URL:** `https://api.bazaarlink.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                 | Context | Best For    | Latency |
 | :----------------------------------------- | ------- | ----------- | ------- |
 | `auto:free`                                | Varies  | `General`   | ~2.56s  |
@@ -1394,7 +1394,7 @@ DGrid is a lightweight inference gateway offering free models through an OpenAI-
 
 🔗 **Base URL:** `https://api.dgrid.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 
 > [!IMPORTANT]
 > This provider requires having to register with a **digital wallet**. You simply need to install a wallet (either as Web extension or from mobile) and create one in order to register, without having to add credits into it.
@@ -1417,7 +1417,7 @@ Electra API is a free inference service from MakuluLinux offering a single model
 
 🔗 **Base URL:** `https://makululinux.us:2007/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model     | Context | Best For  | Latency |
 | :------------- | ------- | --------- | ------- |
 | `electra-free` | Varies  | `General` | ~9.23s  |
@@ -1434,7 +1434,7 @@ FastRouter is a lightweight inference hub offering models with a `:free` suffix 
 
 🔗 **Base URL:** `https://api.fastrouter.ai/api/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                         | Context | Best For  | Latency |
 | :--------------------------------- | ------- | --------- | ------- |
 | `nvidia/nemotron-3-super:free`     | 256K    | `General` | ~2.79s  |
@@ -1454,7 +1454,7 @@ LLMTR provides free access to a variety of models through an OpenAI-compatible e
 
 🔗 **Base URL:** `https://llmtr.com/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                   | Context | Best For    | Latency |
 | :------------------------------------------- | ------- | ----------- | ------- |
 | `liquid/lfm3-1.7b-free`                      | 128K    | `General`   | ~1.0s   |
@@ -1478,7 +1478,7 @@ Munito AI is an EU-based LLM provider that provides access to a variety of speci
 
 🔗 **Base URL:** `https://api.munito.ai/inference/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 
 > [!IMPORTANT]
 > May require **Phone verification** to generate an API Key. Some country codes are not present in this Organization.
@@ -1508,7 +1508,7 @@ OpenRouter is a unified API gateway providing access to hundreds of models from 
 
 🔗 **Base URL:** `https://openrouter.ai/api/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                           | Context | Best For    | Latency |
 | :--------------------------------------------------- | ------- | ----------- | ------- |
 | `google/gemma-4-26b-a4b-it:free`                     | 32K     | `General`   | ~1.0s   |
@@ -1534,7 +1534,7 @@ Opper is an API gateway providing free access to community and poolside models t
 
 🔗 **Base URL:** `https://api.opper.ai/v3/compat`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                          | Context | Best For  | Latency |
 | :---------------------------------- | ------- | --------- | ------- |
 | `gemini/gemma-4-31b`                | 128K    | `General` | ~1.6s   |
@@ -1554,7 +1554,7 @@ Requesty is an API router providing access to free models via an OpenAI-compatib
 
 🔗 **Base URL:** `https://router.requesty.ai/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                                      | Context | Best For    | Latency |
 | :---------------------------------------------- | ------- | ----------- | ------- |
 | `google/gemma-4-31b-it`                         | 32K     | `General`   | ~1.99s  |
@@ -1574,7 +1574,7 @@ TensTorrent is an inference service offering free models through an OpenAI-compa
 
 🔗 **Base URL:** `https://console.tenstorrent.com/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model                             | Context | Best For    | Latency |
 | :------------------------------------- | ------- | ----------- | ------- |
 | `deepseek-ai/DeepSeek-V4.1-Flash-1017` | 128K    | `Reasoning` | ~2.05s  |
@@ -1598,7 +1598,7 @@ Tokeness is an auto-routing inference gateway serving a single free auto model v
 
 🔗 **Base URL:** `https://n.tokeness.dev/v1`
 
-✅ **Verified:** December 12, 2026
+✅ **Verified:** December 13, 2026
 | Free Model      | Context | Best For  | Latency |
 | :-------------- | :------ | :-------- | ------- |
 | `tokeness/free` | Varies  | `General` | ~5.94s  |
