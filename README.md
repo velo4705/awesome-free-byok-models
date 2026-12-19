@@ -1213,7 +1213,7 @@ Zylo API is a unified inference hub providing access to models from DeepSeek, NV
 
 Providers with no replenishing cycle -- use their free models as much as you want; the cost never rises above **$0**.
 
-Filtered for coding and general chat capability across 16 Non-Replenishable providers.
+Filtered for coding and general chat capability across 17 Non-Replenishable providers.
 
 <strong>Jump to a provider or hub:</strong>
 
@@ -1231,6 +1231,7 @@ Filtered for coding and general chat capability across 16 Non-Replenishable prov
   <li><a href="#munito-ai">Munito AI</a></li>
   <li><a href="#openrouter">OpenRouter</a></li>
   <li><a href="#opper">Opper</a></li>
+  <li><a href="#origincoder">OriginCoder</a></li>
   <li><a href="#requesty">Requesty</a></li>
   <li><a href="#tenstorrent">TensTorrent</a></li>
   <li><a href="#tokeness">Tokeness</a></li>
@@ -1523,6 +1524,23 @@ Opper is an API gateway providing free access to community and poolside models t
 | `gemini/gemma-4-26b-moe`            | 128K    | `General` | ~1.5s   |
 | `poolside/laguna-s-2.1`             | 262K    | `Code`    | ~2.1s   |
 | `poolside/laguna-xs-2.1`            | 262K    | `Code`    | ~1.0s   |
+
+### [OriginCoder](https://origincoder.com)
+
+OriginCoder is a multi-model API gateway providing an OpenAI-compatible endpoint. While most models on the platform are pay-as-you-go, `deepseek-v4.1-flash` is offered on a permanent free tier ($0 input / $0 output) with no credit card or prepayment required, running on shared capacity (see the [DeepSeek API Gateway guide](https://origincoder.com/guides/deepseek-api-gateway)). A China mainland mirror is also available at [cn.origincoder.com](https://cn.origincoder.com/).
+
+| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
+| :--------- | :--------- | :----- | :------------- | :-------------- |
+| **Status** | —          | —      | —              | —               |
+
+🎁 **Free Tier Quota:** Free model only (`deepseek-v4.1-flash`, $0/$0, shared capacity) / No Credit Card
+
+🔗 **Base URL:** `https://origincoder.com/v1`
+
+✅ **Verified:** December 19, 2026
+| Free Model            | Context | Best For    | Latency |
+| :-------------------- | ------- | ----------- | ------- |
+| `deepseek-v4.1-flash` | 128K    | `Reasoning` | —       |
 
 ### [Requesty](https://requesty.ai)
 
