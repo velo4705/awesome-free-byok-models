@@ -52,7 +52,7 @@ Providers offering the strongest verified free tiers across different trade-offs
 
 Providers that replenish their free tier on a fixed cycle -- daily, weekly, or monthly quotas of credits or tokens.
 
-Filtered for coding and general chat capability across 42 Replenishable providers.
+Filtered for coding and general chat capability across 41 Replenishable providers.
 
 <strong>Jump to a provider or hub:</strong>
 
@@ -65,7 +65,6 @@ Filtered for coding and general chat capability across 42 Replenishable provider
   <li><a href="#cohere-ai">Cohere AI</a></li>
   <li><a href="#electronhub">ElectronHub</a></li>
   <li><a href="#evolvex">EvolveX</a></li>
-  <li><a href="#fortytwo">FortyTwo</a></li>
   <li><a href="#freeai">Free.ai</a></li>
   <li><a href="#freeinference">FreeInference</a></li>
   <li><a href="#gonka-broker">Gonka Broker</a></li>
@@ -327,23 +326,6 @@ EvolveX is a lightweight inference hub offering models from Google, Meta, MiniMa
 | `poolside/laguna-xs-2.1`                        | 128K    | `Code`        | ~5.23s  |
 | `qwen/qwen4-35b-a3b`                            | 262K    | `Code`        | ~3.0s   |
 | `stepfun-ai/step-5-preview`                     | 128K    | `General`     | ~2.0s   |
-
-### [FortyTwo](https://fortytwo.network/)
-
-FortyTwo is an inference service offering free models through an OpenAI-compatible endpoint. The free tier provides 10 RPM with 250 requests per hour, 500,000 input tokens per hour, and 100,000 output tokens per hour. FortyTwo currently has 1 model verified.
-
-| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
-| :--------- | :--------- | :----- | :------------- | :-------------- |
-| **Status** | ✅          | ✅      | ✅              | ✅               |
-
-🎁 **Free Tier Quota:** 10 RPM / 250 RPH / 500,000 Input TPH / 100,000 Output TPH
-
-🔗 **Base URL:** `https://api.fortytwo.network/v1`
-
-✅ **Verified:** December 20, 2026
-| Free Model                               | Context | Best For    | Latency |
-| :--------------------------------------- | ------- | ----------- | ------- |
-| `deepseek/deepseek-v4.1-flash-1017:free` | 128K    | `Reasoning` | ~7.97s  |
 
 ### [Free.ai](https://free.ai)
 
@@ -959,6 +941,10 @@ TokenHarbor provides free access to mimo and DeepSeek models through an OpenAI-c
 🔗 **Base URL:** `https://tokenharbor.ai/v1`
 
 ✅ **Verified:** December 20, 2026
+
+> [!WARNING]
+> TokenHarbor can sometimes disable your account if "Free Allowance" is used too much.
+
 | Free Model                      | Context | Best For  | Latency |
 | :------------------------------ | ------- | --------- | ------- |
 | `mimo-v2.5:free`                | 128K    | `General` | ~4.27s  |
