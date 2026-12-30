@@ -52,15 +52,17 @@ Providers offering the strongest verified free tiers across different trade-offs
 
 Providers that replenish their free tier on a fixed cycle -- daily, weekly, or monthly quotas of credits or tokens.
 
-Filtered for coding and general chat capability across 37 Replenishable providers.
+Filtered for coding and general chat capability across 40 Replenishable providers.
 
 <strong>Jump to a provider or hub:</strong>
 
 <ul>
   <li><a href="#anyapi-ai">AnyAPI AI</a></li>
   <li><a href="#bee-by-heossi">Bee By HEOSSI</a></li>
+  <li><a href="#clod-ai">Clod AI</a></li>
   <li><a href="#cloudflare-workers-ai">Cloudflare Workers AI</a></li>
   <li><a href="#cohere-ai">Cohere AI</a></li>
+  <li><a href="#dlnew">DL.new</a></li>
   <li><a href="#electronhub">ElectronHub</a></li>
   <li><a href="#evolvex">EvolveX</a></li>
   <li><a href="#freeai">Free.ai</a></li>
@@ -71,6 +73,7 @@ Filtered for coding and general chat capability across 37 Replenishable provider
   <li><a href="#groq-api">Groq API</a></li>
   <li><a href="#helixmind">HelixMind</a></li>
   <li><a href="#intern-ai">Intern AI</a></li>
+  <li><a href="#inferdex">InferDex</a></li>
   <li><a href="#kado-ai">Kado AI</a></li>
   <li><a href="#kenari-ai">Kenari AI</a></li>
   <li><a href="#kilo-gateway">Kilo Gateway</a></li>
@@ -135,6 +138,25 @@ Bee By HEOSSI provides free access to its cell models through an OpenAI-compatib
 | `bee-cell`                | 32K     | `General` | ~11.3s  |
 | `bee-cell-20260710-r1`    | 32K     | `General` | ~11.7s  |
 
+### [Clod AI](https://clod.io)
+
+Clod AI provides free access to a small set of models through an OpenAI-compatible endpoint. The free tier offers free models only with 50 RPD. Clod AI currently has 3 models verified.
+
+| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
+| :--------- | :--------- | :----- | :------------- | :-------------- |
+| **Status** | ✅          | ✅      | ✅              | ✅               |
+
+🎁 **Free Tier Quota:** Free models only / 50 RPD
+
+🔗 **Base URL:** `https://api.clod.io/v1`
+
+✅ **Verified:** December 30, 2026
+| Free Model               | Context | Best For    | Latency |
+| :----------------------- | ------- | ----------- | ------- |
+| `clod/gemma-4-31b-it`    | 32K     | `General`   | ~1.63s  |
+| `clod/qwen3p5-9b`        | 128K    | `General`   | ~1.02s  |
+| `clod/trinity-mini`      | 128K    | `General`   | ~1.63s  |
+
 ### [Cloudflare Workers AI](https://dash.cloudflare.com)
 
 Cloudflare Workers AI runs models on Cloudflare's global edge network using serverless GPUs. The free tier offers 10,000 requests/day shared across all models with near-zero latency from edge locations worldwide. Cloudflare Workers AI currently has 16 models verified.
@@ -197,6 +219,23 @@ Cohere focuses on enterprise-grade NLP with their Command model family -- built 
 | `c4ai-aya-expanse-32b`        | 128K    | `General`   | ~0.82s  |
 | `command-a-reasoning-08-2025` | 256K    | `Reasoning` | ~0.66s  |
 | `command-a-translate-08-2025` | 8K      | `Fallback`  | ~0.55s  |
+
+### [DL.new](https://dl.new)
+
+DL.new is a lightweight inference service offering free access to a single DeepSeek model through an OpenAI-compatible endpoint. The free tier offers DeepSeek models only with 10M TPW. DL.new currently has 1 model verified.
+
+| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
+| :--------- | :--------- | :----- | :------------- | :-------------- |
+| **Status** | ✅          | ✅      | ✅              | ✅               |
+
+🎁 **Free Tier Quota:** Only DeepSeek / 10M TPW
+
+🔗 **Base URL:** `https://api.dl.new/v1`
+
+✅ **Verified:** December 30, 2026
+| Free Model                          | Context | Best For    | Latency |
+| :---------------------------------- | ------- | ----------- | ------- |
+| `deepseek/deepseek-v4.1-flash-1214` | 128K    | `Reasoning` | ~3.79s  |
 
 ### [ElectronHub](https://electronhub.ai)
 
@@ -477,6 +516,26 @@ Intern AI is the official API from Shanghai AI Laboratory for the InternLM model
 | :----------------------- | ------- | ----------- | ------- |
 | `intern-latest`          | 256K    | `General`   | ~1.0s   |
 | `intern-s2`              | 256K    | `Reasoning` | ~1.0s   |
+
+### [InferDex](https://inferdex.dev/)
+
+InferDex is a lightweight inference service offering free access to a small set of Muse Ember and DeepSeek Flash models through an OpenAI-compatible endpoint. The free tier limits you to 1 concurrent request with a daily fair-use allowance. InferDex currently has 4 models verified.
+
+| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
+| :--------- | :--------- | :----- | :------------- | :-------------- |
+| **Status** | ⚠️         | ✅      | ✅              | ⚠️              |
+
+🎁 **Free Tier Quota:** 1 Concurrent Request / Daily fair-use allowance
+
+🔗 **Base URL:** `https://inferdex.dev/v1`
+
+✅ **Verified:** December 30, 2026
+| Free Model                                     | Context | Best For    | Latency |
+| :--------------------------------------------- | ------- | ----------- | ------- |
+| `inferdex/muse-ember-1.1:free`                 | 128K    | `General`   | ~2.74s  |
+| `inferdex/muse-ember-1.1`                      | 128K    | `General`   | ~2.47s  |
+| `inferdex/deepseek-v4.1-flash-1214-batch:free` | 128K    | `Reasoning` | ~5.29s  |
+| `inferdex/deepseek-v4.1-flash-1214-flex:free`  | 128K    | `Reasoning` | ~2.27s  |
 
 ### [Kado AI](https://kado.so)
 
@@ -1076,7 +1135,7 @@ Zylo API is a unified inference hub providing access to models from DeepSeek, NV
 
 Providers with no replenishing cycle -- use their free models as much as you want; the cost never rises above **$0**.
 
-Filtered for coding and general chat capability across 16 Non-Replenishable providers.
+Filtered for coding and general chat capability across 17 Non-Replenishable providers.
 
 <strong>Jump to a provider or hub:</strong>
 
@@ -1085,6 +1144,7 @@ Filtered for coding and general chat capability across 16 Non-Replenishable prov
   <li><a href="#concentrate-ai">Concentrate AI</a></li>
   <li><a href="#apishare">APIShare</a></li>
   <li><a href="#auriko">Auriko</a></li>
+  <li><a href="#beatapi">BeatAPI</a></li>
   <li><a href="#bazaarlink">BazaarLink</a></li>
   <li><a href="#dgrid">DGrid</a></li>
   <li><a href="#electra-api-makululinux">Electra API (MakuluLinux)</a></li>
@@ -1181,6 +1241,26 @@ Auriko is a unified API gateway providing access to 100+ models from top provide
 | `glm-4.5-flash`  | 200K    | `General` | ~2.8s   |
 | `glm-4.6v-flash` | 128K    | `General` | ~3.0s   |
 | `glm-4.7-flash`  | 200K    | `General` | ~2.8s   |
+
+### [BeatAPI](https://beatapi.io/)
+
+BeatAPI is a lightweight inference gateway offering free Flash-tier models through an OpenAI-compatible endpoint. The free tier is limited to 1 RPM for free models only. BeatAPI currently has 4 models verified.
+
+| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
+| :--------- | :--------- | :----- | :------------- | :-------------- |
+| **Status** | ✅          | ✅      | ✅              | ✅               |
+
+🎁 **Free Tier Quota:** 1 RPM / Free models only
+
+🔗 **Base URL:** `https://direct.beatapi.io/v1`
+
+✅ **Verified:** December 30, 2026
+| Free Model                 | Context | Best For    | Latency |
+| :------------------------- | ------- | ----------- | ------- |
+| `deepseek-v4.1-flash-free` | 128K    | `General`   | ~4.72s  |
+| `glm-5.3-flash-free`       | 128K    | `General`   | ~7.63s  |
+| `hy4.1-flash-free`         | 128K    | `General`   | ~2.97s  |
+| `kimi-k3.2-flash-free`     | 128K    | `Reasoning` | ~2.36s  |
 
 ### [BazaarLink](https://bazaarlink.ai)
 
