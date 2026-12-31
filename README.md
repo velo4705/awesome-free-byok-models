@@ -711,13 +711,13 @@ Naga AI is a lightweight inference hub offering a small set of free models from 
 
 ### [NexRoute](https://nexroute.run)
 
-NexRoute is an OpenAI-compatible API gateway with a free tier that has been live since 2026-12-31. Sign-up is by e-mail, with no card and no phone. Linking a Telegram account is optional and only raises the daily quota. The free tier covers `granite-4.0-h-micro` for chat and `bge-base-en-v1.5` for embeddings; the paid models are listed beside them by `/v1/models`. NexRoute currently has 0 models verified.
+NexRoute is an OpenAI-compatible API gateway with a free tier that has been live since 2026-12-31. Sign-up is by e-mail, with no card and no phone. Linking a Telegram account is optional and does not change the quota; it only pays a one-time $0.30 credit for the paid models. The free tier covers `granite-4.0-h-micro` for chat and `bge-base-en-v1.5` for embeddings; the paid models are listed beside them by `/v1/models`. NexRoute currently has 0 models verified.
 
 | Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
 | :--------- | :--------- | :----- | :------------- | :-------------- |
 | **Status** | -         | -      | -              | -               |
 
-🎁 **Free Tier Quota:** 10,000 tokens / 20 requests a day by e-mail (30,000 / 60 with an optional Telegram link) / No Credit Card
+🎁 **Free Tier Quota:** 100,000 tokens / 200 requests a day by e-mail, forever free (no Telegram, phone or KYC) / No Credit Card
 
 🔗 **Base URL:** `https://nexroute.run/v1`
 
