@@ -52,7 +52,7 @@ Providers offering the strongest verified free tiers across different trade-offs
 
 Providers that replenish their free tier on a fixed cycle -- daily, weekly, or monthly quotas of credits or tokens.
 
-Filtered for coding and general chat capability across 40 Replenishable providers.
+Filtered for coding and general chat capability across 41 Replenishable providers.
 
 <strong>Jump to a provider or hub:</strong>
 
@@ -82,6 +82,7 @@ Filtered for coding and general chat capability across 40 Replenishable provider
   <li><a href="#merkium">Merkium</a></li>
   <li><a href="#mixlayer">Mixlayer</a></li>
   <li><a href="#naga-ai">Naga AI</a></li>
+  <li><a href="#nexroute">NexRoute</a></li>
   <li><a href="#nvidia-nim">NVIDIA NIM</a></li>
   <li><a href="#orcarouter">Orcarouter</a></li>
   <li><a href="#poixe-ai">Poixe AI</a></li>
@@ -707,6 +708,22 @@ Naga AI is a lightweight inference hub offering a small set of free models from 
 | `nvidia/nemotron-3.5-super-vl:free`                  | 262K    | `Vision`    | ~0.9s   |
 | `prime-intellect/intellect-4:free`                   | 128K    | `General`   | ~1.5s   |
 | `recursive/flint-v1.1:free`                          | 128K    | `General`   | ~1.5s   |
+
+### [NexRoute](https://nexroute.run)
+
+NexRoute is an OpenAI-compatible API gateway with a free tier that has been live since 2026-12-31. Sign-up is by e-mail, with no card and no phone. Linking a Telegram account is optional and does not change the quota; it only pays a one-time $0.30 credit for the paid models. The free tier covers `granite-4.0-h-micro` for chat and `bge-base-en-v1.5` for embeddings; the paid models are listed beside them by `/v1/models`. NexRoute currently has 0 models verified.
+
+| Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
+| :--------- | :--------- | :----- | :------------- | :-------------- |
+| **Status** | -         | -      | -              | -               |
+
+🎁 **Free Tier Quota:** 100,000 tokens / 200 requests a day by e-mail, forever free (no Telegram, phone or KYC) / No Credit Card
+
+🔗 **Base URL:** `https://nexroute.run/v1`
+
+| Free Model             | Context | Best For  | Latency |
+| :--------------------- | :------ | :-------- | :------ |
+| `granite-4.0-h-micro`  | -       | `General` | -       |
 
 ### [NVIDIA NIM](https://build.nvidia.com)
 
