@@ -723,7 +723,7 @@ NexRoute is an OpenAI-compatible API gateway with a free tier that has been live
 
 | Free Model             | Context | Best For  | Latency |
 | :--------------------- | :------ | :-------- | :------ |
-| `granite-4.0-h-micro`  | -       | `General` | -       |
+| `granite-4.0-h-micro`  | 131K    | `General` | ~1.8s   |
 
 ### [NVIDIA NIM](https://build.nvidia.com)
 
