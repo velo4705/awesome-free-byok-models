@@ -715,7 +715,7 @@ NexRoute is an OpenAI-compatible API gateway with a free tier that has been live
 
 | Capability | Tool Calls | Schema | Error Handling | Rate Limit Safe |
 | :--------- | :--------- | :----- | :------------- | :-------------- |
-| **Status** | -         | -      | -              | -               |
+| **Status** | ✅          | ✅      | ✅              | ✅               |
 
 🎁 **Free Tier Quota:** 100,000 tokens / 200 requests a day by e-mail, forever free (no Telegram, phone or KYC) / No Credit Card
 
